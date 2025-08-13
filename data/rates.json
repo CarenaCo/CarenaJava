@@ -1,0 +1,11 @@
+[
+  {"code":"USD","name":"Dollar (USD)","rateToUSD":1.0,"type":"fiat"},
+  {"code":"EUR","name":"Euro (EUR)","rateToUSD":0.92,"type":"fiat"},
+  {"code":"ARS","name":"Peso Argentino (ARS)","rateToUSD":0.0043,"type":"fiat"},
+  {"code":"BRL","name":"Real Brasileño (BRL)","rateToUSD":0.19,"type":"fiat"},
+  {"code":"GBP","name":"Pound Sterling (GBP)","rateToUSD":1.25,"type":"fiat"},
+  {"code":"JPY","name":"Yen Japonés (JPY)","rateToUSD":0.0068,"type":"fiat"},
+  {"code":"BTC","name":"Bitcoin (BTC)","rateToUSD":62500.0,"type":"crypto"},
+  {"code":"ETH","name":"Ethereum (ETH)","rateToUSD":3300.0,"type":"crypto"},
+  {"code":"USDT","name":"Tether (USDT)","rateToUSD":1.0,"type":"crypto"}
+]
